@@ -1,10 +1,10 @@
 ---
-model: gemini-2.5-flash-latest
+model: gemini-3-flash-preview
 temperature: 1
 tools:
   write: false
   edit: false
-  bash: false
+  bash: true
   read: true
   grep: true
   glob: true
